@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app 
+    xmlns="https://jakarta.ee/xml/ns/jakartaee"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        https://jakarta.ee/xml/ns/jakartaee
+        https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+    version="6.0">
+
+    <!-- ================= SESSION ================= -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <!-- ================= WELCOME ================= -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- ================= LOGIN ================= -->
+    <servlet>
+        <servlet-name>LoginController</servlet-name>
+        <servlet-class>controller.LoginController</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginController</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= LOGOUT ================= -->
+    <servlet>
+        <servlet-name>LogoutController</servlet-name>
+        <servlet-class>controller.LogoutController</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LogoutController</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= REGISTER USER ================= -->
+    <servlet>
+        <servlet-name>RegisterController</servlet-name>
+        <servlet-class>controller.RegisterController</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RegisterController</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= UMROH ================= -->
+    <servlet>
+        <servlet-name>UmrohServlet</servlet-name>
+        <servlet-class>controller.UmrohServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UmrohServlet</servlet-name>
+        <url-pattern>/umroh</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= UMROH REGULER ================= -->
+    <servlet>
+        <servlet-name>UmrohRegulerServlet</servlet-name>
+        <servlet-class>controller.UmrohRegulerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UmrohRegulerServlet</servlet-name>
+        <url-pattern>/umroh-reguler</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= HAJI REGULER ================= -->
+    <servlet>
+        <servlet-name>HajiRegulerServlet</servlet-name>
+        <servlet-class>controller.HajiRegulerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HajiRegulerServlet</servlet-name>
+        <url-pattern>/haji-reguler</url-pattern>
+    </servlet-mapping>
+    
+        <!-- ================= HAJI FURODA ================= -->
+    <servlet>
+        <servlet-name>HajiFurodaServlet</servlet-name>
+        <servlet-class>controller.HajiFurodaServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HajiFurodaServlet</servlet-name>
+        <url-pattern>/haji-furoda</url-pattern>
+    </servlet-mapping>
+<!-- ===================== -->
+    <!-- MANASIK -->
+    <!-- ===================== -->
+    <servlet>
+        <servlet-name>ManasikServlet</servlet-name>
+        <servlet-class>controller.ManasikServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ManasikServlet</servlet-name>
+        <url-pattern>/manasik</url-pattern>
+    </servlet-mapping>
+    <servlet>
+    <servlet-name>DocumentServiceServlet</servlet-name>
+    <servlet-class>controller.DocumentServiceServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DocumentServiceServlet</servlet-name>
+    <url-pattern>/pengurusan-dokumen</url-pattern>
+</servlet-mapping>
+<!-- ================= ADMIN DASHBOARD ================= -->
+    <servlet>
+        <servlet-name>AdminDashboardServlet</servlet-name>
+        <servlet-class>controller.AdminDashboardServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminDashboardServlet</servlet-name>
+        <url-pattern>/admin-dashboard</url-pattern>
+    </servlet-mapping>
+
+    <!-- ================= DELETE SERVLET (HAPUS) ================= -->
+    <servlet>
+        <servlet-name>DeleteServlet</servlet-name>
+        <servlet-class>controller.DeleteServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteServlet</servlet-name>
+        <url-pattern>/hapus</url-pattern>
+    </servlet-mapping>
+    <servlet>
+    <servlet-name>EditUmrohServlet</servlet-name>
+    <servlet-class>controller.EditUmrohServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>EditUmrohServlet</servlet-name>
+    <url-pattern>/edit-umroh</url-pattern>
+</servlet-mapping>
+<!-- ================= EDIT HAJI REGULER ================= -->
+    <servlet>
+        <servlet-name>EditHajiServlet</servlet-name>
+        <servlet-class>controller.EditHajiServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>EditHajiServlet</servlet-name>
+        <url-pattern>/edit-haji</url-pattern>
+    </servlet-mapping>
+<!-- ================= EDIT HAJI FURODA ================= -->
+    <servlet>
+        <servlet-name>EditHajiFurodaServlet</servlet-name>
+        <servlet-class>controller.EditHajiFurodaServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>EditHajiFurodaServlet</servlet-name>
+        <url-pattern>/edit-haji-furoda</url-pattern>
+    </servlet-mapping>
+    <!-- ================= EDIT MANASIK ================= -->
+    <servlet>
+        <servlet-name>EditManasikServlet</servlet-name>
+        <servlet-class>controller.EditManasikServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>EditManasikServlet</servlet-name>
+        <url-pattern>/edit-manasik</url-pattern>
+    </servlet-mapping>
+    <!-- ================= EDIT DOKUMEN ================= -->
+    <servlet>
+        <servlet-name>EditDocumentServlet</servlet-name>
+        <servlet-class>controller.EditDocumentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>EditDocumentServlet</servlet-name>
+        <url-pattern>/edit-dokumen</url-pattern>
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>AddHajiServlet</servlet-name>
+        <servlet-class>controller.AddHajiServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddHajiServlet</servlet-name>
+        <url-pattern>/tambah-haji</url-pattern>
+    </servlet-mapping>
+    <!-- ================= TAMBAH HAJI FURODA ================= -->
+    <servlet>
+        <servlet-name>AddHajiFurodaServlet</servlet-name>
+        <servlet-class>controller.AddHajiFurodaServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddHajiFurodaServlet</servlet-name>
+        <url-pattern>/tambah-haji-furoda</url-pattern>
+    </servlet-mapping>
+    <!-- ================= TAMBAH UMROH REGULER ================= -->
+    <servlet>
+        <servlet-name>AddUmrohServlet</servlet-name>
+        <servlet-class>controller.AddUmrohServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddUmrohServlet</servlet-name>
+        <url-pattern>/tambah-umroh</url-pattern>
+    </servlet-mapping>
+    <!-- ================= TAMBAH MANASIK ================= -->
+    <servlet>
+        <servlet-name>AddManasikServlet</servlet-name>
+        <servlet-class>controller.AddManasikServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddManasikServlet</servlet-name>
+        <url-pattern>/tambah-manasik</url-pattern>
+    </servlet-mapping>
+    <!-- ================= TAMBAH DOKUMEN ================= -->
+    <servlet>
+        <servlet-name>AddDocumentServlet</servlet-name>
+        <servlet-class>controller.AddDocumentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddDocumentServlet</servlet-name>
+        <url-pattern>/tambah-dokumen</url-pattern>
+    </servlet-mapping>
+</web-app>
